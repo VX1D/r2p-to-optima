@@ -1,0 +1,95 @@
+MIT License
+
+Copyright (c) 2025
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+-------------------------------------------------------------------------------
+THIRD-PARTY TRADEMARKS AND PRODUCT NAMES
+-------------------------------------------------------------------------------
+
+This software interacts with third-party products and systems. All product
+names, trademarks, and registered trademarks mentioned in this project and
+its documentation are the property of their respective owners. Their use here
+does not imply any affiliation, endorsement, sponsorship, or association
+between this project and those companies.
+
+  Comarch ERP Optima
+    "Comarch ERP Optima" is a registered trademark of Comarch S.A.,
+    headquartered in Krakow, Poland. Comarch S.A. is not affiliated with
+    this project and has not authorized, endorsed, or reviewed it in any way.
+
+  Symfonia R2P
+    "Symfonia" and "Symfonia R2P" are trademarks of Asseco Poland S.A.
+    Asseco Poland S.A. is not affiliated with this project and has not
+    authorized, endorsed, or reviewed it in any way.
+
+  Microsoft SQL Server
+    "Microsoft" and "SQL Server" are registered trademarks of Microsoft
+    Corporation. Microsoft Corporation is not affiliated with this project.
+
+
+-------------------------------------------------------------------------------
+REVERSE ENGINEERING NOTICE
+-------------------------------------------------------------------------------
+
+Portions of this software were developed through reverse engineering of
+database schemas and application behavior of third-party commercial software
+(Comarch ERP Optima). This was done solely for the purpose of achieving
+interoperability between software systems, which is permitted under applicable
+law in many jurisdictions, including Article 6 of the European Union Software
+Directive (2009/24/EC).
+
+No proprietary source code, binaries, or copyrighted material from any
+third-party software has been copied, extracted, or incorporated into this
+project. The schema mappings, field names, and database structure information
+present in this codebase were obtained through lawful observation of a
+legitimately licensed installation.
+
+
+-------------------------------------------------------------------------------
+DISCLAIMER OF WARRANTIES AND LIMITATION OF LIABILITY
+-------------------------------------------------------------------------------
+
+This software is provided for informational and educational purposes. It
+performs operations on SQL Server databases, including generating and executing
+SQL statements that insert and modify data. By using this software you
+acknowledge and agree that:
+
+  1. DATA RISK: Database migration is inherently risky. You are solely
+     responsible for maintaining backups of all data before running any
+     migration. The authors accept no liability for data loss, corruption,
+     or any other damage arising from the use of this software.
+
+  2. NO GUARANTEES OF COMPATIBILITY: The database schema mappings in this
+     project reflect a specific version of Comarch ERP Optima. Comarch S.A.
+     may change their database schema in any update without notice. The
+     authors make no guarantee that this software will work correctly with
+     any particular version of Comarch ERP Optima or Symfonia R2P.
+
+  3. PRODUCTION USE: This software has been used in production environments
+     but is provided without any warranty of fitness for a particular purpose.
+     Always validate generated SQL in a non-production environment before
+     running against live data.
+
+  4. LEGAL COMPLIANCE: You are responsible for ensuring that your use of this
+     software complies with all applicable laws and regulations, including
+     but not limited to data protection regulations (RODO/GDPR), and the
+     terms of service of any third-party software you connect it to.

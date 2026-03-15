@@ -1,0 +1,11 @@
+.env
+*.pyc
+__pycache__/
+*.log
+input/
+*.7z
+*.bak
+r2p/exports/*.xml
+r2p/exports/*.log
+export/*.sql
+r2p/exports/*.csv
